@@ -1,6 +1,6 @@
-// bililiteRange.js 2026-06-17
+// bililiteRange.js 2026-12-26
 
-// bililiteRange.js commit a4e44e6
+// bililiteRange.js commit ab3534d
 'use strict';
 
 let bililiteRange; // create one global variable
@@ -679,7 +679,7 @@ bililiteRange.createOption = function (name, desc = {}){
 
 })();
 
-// bililiteRange.find.js commit a4e44e6
+// bililiteRange.find.js commit ab3534d
 'use strict';
 
 (function(bililiteRange){
